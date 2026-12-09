@@ -69,11 +69,11 @@ namespace NinjaTrader.NinjaScript.Strategies.Shelved
 				MaxTradesPerDay		= 1;
 				AllowLong			= true;
 				AllowShort			= true;
-				UseRangeStop		= true;		// stop at opposite side of range
-				StopLossTicks		= 40;		// used only if UseRangeStop = false
-				UseFixedTarget		= false;
-				ProfitTargetTicks	= 60;		// used only if UseFixedTarget = true
-				TargetRangeMultiple	= 1.0;		// target = range width x this
+				UseRangeStop		= false;	// true = stop at opposite side of range
+				StopLossTicks		= 75;		// used only if UseRangeStop = false
+				UseFixedTarget		= true;		// false = target is range width x TargetRangeMultiple
+				ProfitTargetTicks	= 150;		// used only if UseFixedTarget = true
+				TargetRangeMultiple	= 1.0;		// target = range width x this (used only if UseFixedTarget = false)
 				ShowDebug			= false;
 			}
 			else if (State == State.Configure)
