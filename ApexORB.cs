@@ -23,7 +23,7 @@ using NinjaTrader.NinjaScript.DrawingTools;
 #endregion
 
 // This namespace holds Strategies in this folder and is required. Do not change it.
-namespace NinjaTrader.NinjaScript.Strategies.Shelved
+namespace NinjaTrader.NinjaScript.Strategies
 {
 	public class ApexOrb : Strategy
 	{
