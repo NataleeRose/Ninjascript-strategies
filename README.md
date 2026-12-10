@@ -4,7 +4,7 @@ NinjaScript trading strategies and indicators for NinjaTrader 8, written in C#.
 
 ## Available for custom NinjaScript development
 
-I build NinjaTrader 8 strategies and indicators in NinjaScript (C#). I'm also a funded futures trader on NQ/MNQ, so I build strategies I'd trade myself.
+I build NinjaTrader 8 strategies and indicators in NinjaScript (C#). I'm also a futures trader on NQ/MNQ since 2023, so I build strategies I'd trade myself.
 
 **What I can do:**
 - Turn your trading rules into a working NT8 strategy
@@ -16,6 +16,6 @@ I build NinjaTrader 8 strategies and indicators in NinjaScript (C#). I'm also a 
 
 **How it works:** Send me your idea and I'll tell you honestly whether it's testable and what it would take. Projects are scoped and quoted up front.
 
-**Contact:** natalee3260@gmail.com
+**Contact:** codedbynatalee@gmail.com
 
 *I don't promise profits. I build and test strategies honestly.*
